@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hey folks, I'm JustinB61499
 
-<!--
-**JustinB61499/JustinB61499** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Database engineer · Fixing bugs and making coffee
 
-Here are some ideas to get you started:
+> Hi — Mobile developer • Lua • native Thai, fluent Dutch • pixel art 🧩
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a database engineer. Learning, building, repeating. Based in Bergen.
+
+**Which languages do you speak?**
+Native Dutch, conversational Estonian.
+
+_Thanks for stopping by!_
